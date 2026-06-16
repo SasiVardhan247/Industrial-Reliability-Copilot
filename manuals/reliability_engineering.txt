@@ -1,0 +1,57 @@
+FMEA
+ 
+Failure Mode and Effects Analysis
+ 
+Purpose:
+Identify failure modes.
+ 
+Process:
+1. Identify component.
+2. Identify failure.
+3. Determine severity.
+4. Determine occurrence.
+5. Determine detectability.
+6. Calculate RPN.
+ 
+------------------------------------------------
+ 
+Root Cause Analysis
+ 
+Purpose:
+Identify underlying causes.
+ 
+Methods:
+- 5 Whys
+- Fishbone Diagram
+- Fault Tree Analysis
+ 
+------------------------------------------------
+ 
+Predictive Maintenance
+ 
+Definition:
+Maintenance based on equipment condition.
+ 
+Benefits:
+- Reduced downtime
+- Reduced maintenance cost
+- Increased reliability
+ 
+------------------------------------------------
+ 
+MTBF
+ 
+Mean Time Between Failures
+ 
+Definition:
+Average operating time before failure.
+ 
+------------------------------------------------
+ 
+MTTR
+ 
+Mean Time To Repair
+ 
+Definition:
+Average repair duration.
+ 

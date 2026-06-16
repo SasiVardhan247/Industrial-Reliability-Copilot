@@ -1,0 +1,46 @@
+SAFETY-001
+ 
+Lockout Tagout
+ 
+Purpose:
+Prevent accidental startup.
+ 
+Steps:
+1. Shutdown equipment.
+2. Disconnect energy.
+3. Apply lock.
+4. Verify isolation.
+ 
+------------------------------------------------
+ 
+SAFETY-002
+ 
+Rotating Equipment Safety
+ 
+Requirements:
+- PPE
+- Guards installed
+- Safe distance maintained
+ 
+------------------------------------------------
+ 
+SAFETY-003
+ 
+Pressure System Safety
+ 
+Requirements:
+- Depressurize equipment
+- Verify zero pressure
+- Use approved gauges
+ 
+------------------------------------------------
+ 
+SAFETY-004
+ 
+Thermal Hazard Safety
+ 
+Requirements:
+- Heat resistant gloves
+- Thermal inspection
+- Temperature verification
+ 

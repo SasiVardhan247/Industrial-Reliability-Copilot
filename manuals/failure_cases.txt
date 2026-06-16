@@ -1,0 +1,100 @@
+CASE-001
+ 
+Equipment:
+Industrial Compressor
+ 
+Symptoms:
+High temperature
+Efficiency reduction
+ 
+Telemetry:
+sensor_11 high
+sensor_12 high
+ 
+Root Cause:
+Compressor blade erosion
+ 
+Corrective Action:
+Blade replacement
+ 
+Downtime:
+4 hours
+ 
+Cost:
+$2500
+ 
+------------------------------------------------
+ 
+CASE-002
+ 
+Equipment:
+Pump
+ 
+Symptoms:
+High vibration
+ 
+Telemetry:
+sensor_7 high
+ 
+Root Cause:
+Bearing wear
+ 
+Corrective Action:
+Bearing replacement
+ 
+Downtime:
+3 hours
+ 
+Cost:
+$1500
+ 
+------------------------------------------------
+ 
+CASE-003
+ 
+Equipment:
+Motor
+ 
+Symptoms:
+Pressure instability
+ 
+Telemetry:
+sensor_20 anomaly
+ 
+Root Cause:
+Seal leakage
+ 
+Corrective Action:
+Seal replacement
+ 
+Downtime:
+2 hours
+ 
+Cost:
+$1200
+ 
+------------------------------------------------
+ 
+CASE-004
+ 
+Equipment:
+Compressor
+ 
+Symptoms:
+Fuel instability
+ 
+Telemetry:
+sensor_21 anomaly
+ 
+Root Cause:
+Fuel injector degradation
+ 
+Corrective Action:
+Injector replacement
+ 
+Downtime:
+3 hours
+ 
+Cost:
+$1800
+ 

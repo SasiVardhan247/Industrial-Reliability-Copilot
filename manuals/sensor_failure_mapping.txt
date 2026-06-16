@@ -1,0 +1,98 @@
+SENSOR_7
+ 
+Description:
+Vibration Monitoring
+ 
+Abnormal Conditions:
+- Bearing wear
+- Shaft misalignment
+- Rotor imbalance
+- Loose mounting
+ 
+Symptoms:
+- Increased vibration
+- Audible noise
+- Heat generation
+ 
+Recommended Inspection:
+- Bearing inspection
+- Alignment check
+- Lubrication review
+ 
+------------------------------------------------
+ 
+SENSOR_11
+ 
+Description:
+Thermal Monitoring
+ 
+Abnormal Conditions:
+- Compressor degradation
+- Cooling blockage
+- Excess friction
+ 
+Symptoms:
+- Temperature rise
+- Efficiency loss
+ 
+Recommended Inspection:
+- Compressor stage inspection
+- Cooling path verification
+ 
+------------------------------------------------
+ 
+SENSOR_12
+ 
+Description:
+Compressor Efficiency Monitoring
+ 
+Abnormal Conditions:
+- Blade erosion
+- Seal wear
+- Airflow restriction
+ 
+Symptoms:
+- Pressure loss
+- Reduced efficiency
+ 
+Recommended Inspection:
+- Blade inspection
+- Seal verification
+ 
+------------------------------------------------
+ 
+SENSOR_20
+ 
+Description:
+Pressure Monitoring
+ 
+Abnormal Conditions:
+- Seal leakage
+- Pressure instability
+ 
+Symptoms:
+- Pressure fluctuations
+ 
+Recommended Inspection:
+- Pressure stage inspection
+- Seal replacement review
+ 
+------------------------------------------------
+ 
+SENSOR_21
+ 
+Description:
+Fuel System Monitoring
+ 
+Abnormal Conditions:
+- Fuel injector fault
+- Flow irregularities
+ 
+Symptoms:
+- Fuel instability
+- Efficiency degradation
+ 
+Recommended Inspection:
+- Injector inspection
+- Flow verification
+ 

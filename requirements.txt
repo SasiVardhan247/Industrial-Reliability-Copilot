@@ -1,0 +1,16 @@
+gradio
+joblib
+tensorflow
+scikit-learn 
+matplotlib 
+seaborn
+huggingface-hub==0.34.0
+transformers
+tf-keras
+langchain_community
+langchain_huggingface
+sentence-transformers
+faiss-gpu
+gtts
+openai-whisper
+ffmpeg

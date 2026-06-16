@@ -1,0 +1,72 @@
+SOP-001
+Bearing Replacement
+ 
+Purpose:
+Replace damaged bearing assembly.
+ 
+Steps:
+1. Shutdown equipment.
+2. Apply lockout/tagout.
+3. Remove housing.
+4. Inspect shaft.
+5. Remove damaged bearing.
+6. Install replacement bearing.
+7. Lubricate assembly.
+8. Reassemble equipment.
+9. Perform test run.
+ 
+Safety:
+- Safety glasses
+- Gloves
+- Lockout/tagout mandatory
+ 
+------------------------------------------------
+ 
+SOP-002
+Compressor Inspection
+ 
+Purpose:
+Inspect compressor degradation.
+ 
+Steps:
+1. Isolate compressor.
+2. Inspect blades.
+3. Inspect seals.
+4. Verify pressure stages.
+5. Record wear measurements.
+6. Replace damaged parts.
+7. Test operation.
+ 
+Safety:
+- Pressure release required
+- PPE mandatory
+ 
+------------------------------------------------
+ 
+SOP-003
+Rotor Alignment
+ 
+Purpose:
+Correct rotor imbalance.
+ 
+Steps:
+1. Measure alignment.
+2. Verify shaft position.
+3. Correct offset.
+4. Validate vibration reduction.
+ 
+------------------------------------------------
+ 
+SOP-004
+Emergency Shutdown
+ 
+Purpose:
+Prevent catastrophic failure.
+ 
+Steps:
+1. Stop equipment.
+2. Isolate energy sources.
+3. Notify operations.
+4. Perform inspection.
+5. Document findings.
+ 

@@ -1,0 +1,65 @@
+INCIDENT-001
+ 
+Equipment:
+Compressor
+ 
+Observed Symptoms:
+Temperature increase
+ 
+Telemetry:
+sensor_11 high
+sensor_12 high
+ 
+Root Cause:
+Compressor degradation
+ 
+Action Taken:
+Blade replacement
+ 
+Result:
+Efficiency restored
+ 
+------------------------------------------------
+ 
+INCIDENT-002
+ 
+Equipment:
+Pump
+ 
+Observed Symptoms:
+High vibration
+ 
+Telemetry:
+sensor_7 high
+ 
+Root Cause:
+Bearing wear
+ 
+Action Taken:
+Bearing replacement
+ 
+Result:
+Vibration reduced by 80%
+ 
+------------------------------------------------
+ 
+INCIDENT-003
+ 
+Equipment:
+Motor
+ 
+Observed Symptoms:
+Pressure fluctuations
+ 
+Telemetry:
+sensor_20 anomaly
+ 
+Root Cause:
+Seal leakage
+ 
+Action Taken:
+Seal replacement
+ 
+Result:
+Pressure stabilized
+ 
