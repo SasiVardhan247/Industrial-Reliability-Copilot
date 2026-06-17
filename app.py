@@ -3,9 +3,6 @@ import pandas as pd
 import re
 import matplotlib.pyplot as plt
 
-from huggingface_hub import login
-
-
 import whisper
 from gtts import gTTS
 import tempfile
